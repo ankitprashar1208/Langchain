@@ -1,0 +1,191 @@
+having beating all of the main game and DLC bosses of Elden Ring at level one, known as Rune Level One or RL1 challenge run, I find myself reflective on not just my experience, but how other people relate to this game and challenge runs themselves.
+
+For folks who don’t know, Elden Ring is a Souls game, like Dark Souls, and has a reputation for being extremely difficult and lowkey just for masochists who like to suffer.
+
+It’s a fantasy action role-playing game where you’re tasked with slaying demons, dragons, and gods with a character that’s never that much stronger than your average gym rat, cursed with rebirth only so bosses can kill you harder.
+
+So, an RL1 is taking that basic premise and saying let’s make this more difficult. If suffering is like caffeine, you’re telling your barista you need three espresso shots to even feel anymore and your therapist doesn’t even know where to begin to unpack that.
+
+The difficulty means you’re not even a gym rat, you’re just some rando from Waffle House with a sword and a dream. And to know Waffle House is to know there is hope.
+
+The game isn’t really about suffering, it’s about the journey you take to winning. Every single boss fight starts from a state of failure and hopelessness, from a position you have no real chance of winning, and should give up. Where it is only through perseverance, creativity, and effort that you turn impossibility into victory.
+
+This is true of anyone who picks up a controller to play these games at any level. They’re built around the ebbs and flows of despair and triumph. RL1 runs simply take these cycles into the extreme. But it isn’t just the glory that matters, the reward of low level runs is in fully understanding not just the mechanics of the game, but the hidden melody of the designers themselves as battles becomes duets between their design and your inputs.
+
+And what I especially love about Elden Ring is that while boss mechanics are static, there is an enormous diversity you’ll find in playstyles, problem-solving, player intent, and goals. And what’s even more wild is that despite this, there is actually just one correct way!
+
+The Objectively Right Way to Play Elden Ring
+I think the most difficult task in discussions or critiques about Souls games is defining our parameters. These days, any article or video about games like this has to have an EA style terms and conditions box to even start.
+
+Press enter or click to view image in full size
+
+You’re not allowed to play the rest of the game if you can’t beat this guy.
+The discussion ON the discussion is so layered and complex it has its own meta and strategies. I even typed up two hundred words before I realized how boring it’d be to read through another laundry list of qualifications, so in simple terms, there is no wrong way have fun in a way that makes sense to you. However —
+
+I think there is a world of interesting conversation when we stop positioning the correct way to play and start arguing about why we personally play how we do.
+
+Joseph Anderson has two critique videos on Elden Ring game design. One around launch and another when the DLC came out. He is notable because he has all the same opinions that I do, which means he’s objectively correct. And if you don’t want to watch the videos, they’re a high-level analysis of game design for what works or doesn’t from a more impartial lens.
+
+I bring him up specifically because his secondary video serves as commentary on the reaction to his first video. Where his critiques of some elements of the game being poorly designed or too difficult were agreed with at launch, then disagreed with after community solutions made difficult aspects of the game either easier or manageable.
+
+I think he makes compelling points in his first and second videos, I think he offers a very intelligent deconstruction of the game and its mechanics, and effectively argues for what makes games fun for him. He identifies the many places he found frustrating and acknowledges any challenge can be overcome with sufficient time, but that he specifically doesn’t personally want to invest that time and believes it is too much of an ask on the player.
+
+My arguments in this essay will be about why this challenge is worth exploring, but my goal here isn’t to say how other people play are wrong. Rather, I just want to explore what makes playing Elden Ring at level 1 so enriching as an experience where you hit a flow state mixed in skill, perseverance, grit, and hope.
+
+And I think the amount someone invests personally into the challenge, problem solving, and execution will find their pursuits pay off in exponentials and create frameworks that can be applied to the rest of our life. I think it’s the absolute best way to enjoy the game, but I also think there is a lot of misconception around it that I have to define and explore.
+
+Anyways…
+
+The Objectively Right Way to Play RL1
+I first want to explore the many ways I’ve seen players attempt to take on this challenge and go over why I believe their experiences might not be that enriching or may fail to be satisfying experiences. I think folks might be surprised at the diversity of the playstyles, approaches, and experiences that can exist in a limited format like RL1 challenge runs.
+
+The biggest misconception I hear is the belief that the difficulty is the point. And while difficulty is certainly the spice that makes the dish work, it isn’t the reason you’re eating. And you can actually kill every boss in a single hit in the game, even at level one…apparently.
+
+Press enter or click to view image in full size
+
+You can actually kill every boss in one hit at level 1 — https://www.youtube.com/pa1mMRpNPBA
+A guy called “Dr One Shot” did something no Elden Ring player dared to do, they killed bosses with math. Effing Goat. A legit One Punch Man given form in the lands between.
+
+As impressive as the feat is, it represents the complete antithesis to what I want out of a lvl-1 run, because it completely takes away the agency afforded to the bosses in the game.
+
+While careful manipulation and strong, skillful execution does often need to occur within most of the 1-hit strategies, this approach, by design, doesn’t strictly care about what the boss can do. There is no ebb and flow to the fight, just ebb. 100% ebb, overwhelming ebb.
+
+And while I think the journey to figuring this out was extremely rewarding, complex, difficult, and a complete mastery of game mechanics, I’m not sure mimicking this run is fun for anyone for very long if they simply follow the setup guides. The outcomes are predetermined.
+
+I think it’s ultimately a solipsistic expression, and I carry this criticism to anyone playing an extremely optimized build that still makes most boss fights trivial at level one. Especially if that person has copied a build they saw online and is playing for only the purpose of winning, just asking as a tourist in the land. Who doesn’t care how a boss’s health drops to zero, only that it does. And only so they can stand Elden Lord at the end of it.
+
+Because the truth is external information about solved states makes the fights of Elden Ring all but trivial, even at RL1. And if someone pursues this path, then the journey isn’t particularly hard, engaging, or rewarding. It’s just going through the motions.
+
+However, don’t come at me just yet. Everyone has layered experiences, knowledge, and goals coming into these challenges. I’m just trying to isolate how folks might short-sell themselves if they look up winning builds or guides before they’ve even tried to puzzle things out themselves. And I also want to define a concept of information-level that I think people have talked around broadly, but not defined specifically.
+
+The Information-Level in Elden Ring
+On release, Reddit was nothing but keyboard spam about how Malenia was a jank, broken, unfair, unwinnable garbage fight without Mimic Tear. I know because I was there. I wrote it.
+
+And I think players underestimate just how powerful information can be. People find Malenia a manageable fight today, myself included, because they can look up how to deal with all of her attacks. That wasn’t present during the first few days of launch.
+
+The boss didn’t change, the community didn’t change, but information did.
+
+A key argument that Joseph Anderson makes in his critiques is he saw players take the external information crowdsourced by a million players and use it to mitigate what he felt was unfair difficulty intrinsic to the game and asked far too much for an average player to overcome. And then people would retroactively justify the game as fair because the fights were solved.
+
+I think it’s easier to understand this if you’re thinking about riddles, where once you have the answer, then figuring out all the logic that was supposed to lead to it becomes effortless or blindingly obvious. That does not mean that coming to the answer was easy, but coming to the answer retroactively certainly is.
+
+And I think he is absolutely right. Malenia was not fair at all and still isn’t, but we made the fight fair through effort and collaborative information sharing to artificially rebalance the fight as easier through just information.
+
+I love that fight now, but what got me to love the fight was the absolute knowledge I could actually dodge the Waterfowl Ultimate she uses. For hours, I assumed it was completely unavoidable damage, because no way I tried to dodge ever seemed to matter.
+
+And I only bring this up because your hypothetical “information-level” has infinitely more bearing on a fight than your character strength or execution and I don’t think people realize that.
+
+Fights are a puzzle as much as they’re about anything else. My hypothetical above was actually practical application. The puzzle we figure out in a fight is finding out the safe openings, what can be countered, what is effective, what is the whole moveset and how does it change depending on where a player is? What is the language and tempo of the boss and how does a player meet that dance? It isn’t only figuring out the steps, but it’s also executing them to make something beautiful in the exchange.
+
+And I think where people shortchange themselves in the RL1 experience is they maximize their information level prior to starting by exploring the solved states of the game. I think they might be so intimidated they feel they need to do that just to have a chance or possibly saw a video of a YouTuber they like do it before they started their own RL1 run.
+
+Press enter or click to view image in full size
+
+OceaTwo Doing a RL1 Critique “IS Elden Ring Better at LEVEL 1?” — https://www.youtube.com/watch?v=ORPotO4k4j0
+Something I noticed across almost every video I watched on RL1 was the consistency in playstyles and weapon choice. OceaTwo above is featured using the Star Fist weapon, something that’s generally considered extremely strong. Across the playthrough, they also use the Serpent-Hunter great spear, a commonly used weapon in RL1 due to damage, scaling, and lack of stat requirements.
+
+While this wasn’t true of Ocea, most players I watched also completed the majority of fights naked, because of a belief they’d die in one hit anyways, so the majority specialized in maximizing their damage.
+
+And while these players could have come to these conclusions on their own, through their own experimentation, or out of personal choice, it’s hard to believe that when it appears to be all of them. I don’t think the majority of players would intuitively know how broken Star Fist is or think the gimmick weapon would be worth using.
+
+Get Faye Seidler’s stories in your inbox
+Join Medium for free to get updates from this writer.
+
+Enter your email
+Subscribe
+
+Remember me for faster sign in
+
+I also don’t think each player was following a step-by-step guide. I think like within normal play, they came from various places of info-level and possibly sought out answers when they got stuck. I think an RL1 playthrough should be someone’s 3rd or 4th playthrough, where you’re not exactly blind, but ideally, you’re not in a state where you know exactly how you will win every fight.
+
+It is just the lack of diversity in the answers that I saw people come up with that was disappointing to me, especially in a game that gives you as many tools as Elden Ring.
+
+The thing I am most interested in when I’m looking at RL1 content is the unique signature of each player, the unique problem-solving they used to overcome the challenge before them, and the considerations they made across the fight.
+
+Malenia’s signature waterfowl dance can be interrupted by throwing a freezing pot at her while she’s up in the air. I would never think to do that or try that. It’s a common recommendation today. But I’d be so much more blown away by following someone who used pots more consistently in their fights as a preferred playstyle, being someone who benefited from this in the fight.
+
+I personally used the shield against Malenia, and there are specific shield punishes that are highly effective if you use guard counters with long swords. I’ve never seen anyone else use my setup or talk about it. I’m sure I’m not unique or the only person to do it, it isn’t the most effective strategy, but it’s consistent and satisfying. It is a problem I solved uniquely on my own because of how I prefer to play — sword and board.
+
+Anyone can win, but how did someone win? I think that’s exciting, and in a game like Elden Ring should be diverse, it should be different in every video and experience. And so much of what I watched was simply echoes of answers long determined.
+
+Press enter or click to view image in full size
+
+ToweringPants No Hits Bayle, level one, GOAT — https://www.youtube.com/watch?v=Cp-tSXtr4Cg
+And even worse was people who completely disregarded the fights, because of exploits that effectively made it a cutscene death for the boss with extra effort.
+
+ToweringPants did a video series comparing the difficulty of all the Souls Games at level one, and I was excited to see that video because I wanted to see the creativity that went into games I hadn’t played that way.
+
+I wanted to see what their problem-solving was for each of the fights, and while that existed across his Dark Souls commentary, he doesn’t even engage with what I believe are the two most interesting fights in Elden Ring — Bayle and Promised Consort Radahn.
+
+There are similar videos where Iron Pineapples defeats bosses through exploits, but his series was specifically exploring that in an intentional way. I think the way Iron did it was fine, I think cheese can be fun, but for an RL1 run for most players, it sort of seems to defeat the point.
+
+To circle back, I do think one-shotting a boss at level one is an impressive feat to accomplish and kind of boring to reproduce. I think beating bosses through gimmicks is an interesting deconstruction of the game, but I still find it offers little personal growth or reward. And I think starting from a high info-level state takes away the enjoyment of personally figuring out how to overcome what feels like impossible odds, and it’s difficult to find a flow state when you’re following a flow chart. Heh.
+
+No player is wrong for their approach. ToweringPants beat the game by their standard, even if it seemed like they may have just been trolling by the end. (They gave Radahn a 1.5 out of 10 for difficulty, bro was furious.)
+
+And again, my point isn’t these players are wrong for how they played. I’m giving these as examples of experiences I don’t think are necessarily anything other than fun and I think there are deeper ways to play and apply oneself. And I’ll say some components of these playstyles are certainly very difficult, interesting, or rewarding on their own merits.
+
+Yet, I personally believe the point of doing RL1 is to challenge yourself, to problem-solve impossible states, and still somehow find a way to win. It’s one of the greatest feelings. And I think it’s a height that is only made possible by the amount you invest.
+
+RL1 is About Overcoming the Impossible
+So, I did explore a ton of content to see if anyone had the same feelings I did about these sorts of runs. I found the powerhouses, the god gamers, the exploratory critics, and finally I found a video that really understood everything about what I wanted out of this challenge. And it’s a coincidence we both wore silly masks…I think?
+
+Press enter or click to view image in full size
+
+Gred Glintstone — Posing after a scadu level 0, RL1 Victory https://www.youtube.com/watch?v=b0_eCTMODPg (I just realized we did the same emote, wtf.)
+Gred Glintstone starts his 3-hour video off by challenging the player to defeat the first major boss of Elden Ring by only parrying them. He does this because he wants people to know these challenges are not impossible. That they’re difficult, but manageable. And he wants people to have a task of doing something that feels inconceivable and winning anyway.
+
+His video serves as part critique of the game, part exploration of his problem solving, and part answer to how to overcome the fights for people who get stuck. I think so much of his video is legitimately inspiring, especially his final message to players and what Elden Ring is about. And I think because of this, if you’re never gonna pick up the controller to do this run, this is the video to watch to capture all the feelings I want players to have.
+
+At the same time, I can’t recommend watching it if you truly want to experience an RL1 run, because it will maximize your info-level.
+
+I think the perfect way to play these runs is when you don’t know everything about the game. You don’t know every item or what everything can do, or the best strategies. This run is about exploring and finding your limits and bouncing off those walls to find the way forward that must exist. I’m not saying never use a website, but you should prioritize looking up information about how things work, rather than information about what things work.
+
+When I fought Godskin Duo for the first time at level one, I died for hours without any progress. I eventually found out that I could put them to sleep. So, I used sleep arrows and started getting somewhere in the fight. But then I ran out of these arrows, popped myself into the warrior pot village to farm more, and had my face slapped with the absolute injustice of the reality that sleep arrows are a finite item in the world.
+
+I never had a reason to hit that limit. I had no idea there were even limited single-use items in the game until that moment. And I had realized at that moment the only shot I had was gone, literally forever. So, I looked up other ways to make sleep happen and found the sleep sword. The sword required extra INT to wield, so I found the talisman for that.
+
+I discovered that these solutions I came to created this cascading list of subgoals and conditions I had to fill, often with items locked behind different zones or bosses or other challenges. And not just for this one boss, for basically every boss it was this kind of problem-solving that redefined the entire game for me. And I don’t want to get too far into that, for all the reasons I said, but I’ll say one more thing.
+
+I died countless times to the Fire Giant, until I made a realization that I never had to make in the base game. I realized I could be overburdened while on my horse without any consequence to my movement. And that meant I could take so much more damage on my horse without sacrificing mobility. And I still think there is almost nobody who really thinks about or interacts with that mechanical reality, because so often it doesn’t matter at all. But in that fight, for that purpose, it was game-breaking for me.
+
+I would never have discovered this about the game, unless I put myself into the uncomfortable position of the impossible and tasked myself with solving it. And the reward for winning, for putting in my own effort, was immense.
+
+There is a magic that happens in these fights when you take them on with uncertainty. Where you’re not even sure about your solutions or what you’re trying will work. You do often get your face caved in, but you reflect on what you did wrong. You think about if you should try more defense or attack, a better roll, a different spell, something unique for the fight itself, a particular item — you problem solve it. And as you keep trying, you shave away all your failures, you hone in on what can work, and eventually you see your pathway to victory.
+
+And usually, by that point, you’re maybe halfway there. You still need to practice great execution and maybe get lucky. But you know you can do it. You know you have everything you need, and it is possible and you can win. And then…you do. You find yourself on the other side of impossible. And it feels otherworldly.
+
+And Elden Ring is just a game. It’s just a simulation. But stop to think about what you simulated. The feelings of impossibility that were overcome are real, and they can be applied to so much more than just the game.
+
+What the Game Says About Life
+Ever feel like you don’t have any power to change the world today, everything feels impossible, and you get punished for anything you do? Does that experience sort of ring a bell?
+
+Elden Ring is a video game, it isn’t life. It isn’t real, you’re not actually a hero with a sword against a god, but our perseverance to overcome the challenges is. The mental fortitude to not give up despite the impossible odds is real. The dedication to keep trying, to keep getting up, to keep attempting to find a solution to a problem that feels insurmountable and has no tangible reward except our own satisfaction, is the same talent anyone can bring to changing the world or improving their life.
+
+And more importantly, no matter how difficult, unfair, and impossible Elden Ring feels at RL1 — you can win. You can put in the effort and time it takes to master the fights and overcome them.
+
+What we get in RL1 isn’t just a deeply enriching experience that allows us to appreciate ourselves and the game more; we get a profound sense of empowerment and practice at figuring out how to fight when we’re weak.
+
+This is something I think exists in the fabric of all Souls Games and why players pursue the experience, but it is so much more pronounced at RL1, and the height is exponential rather than linear. You walk out of some of those boss fights with a legitimate belief you can conquer anything.
+
+I don’t think every game offers this kind of experience, and I think that’s what I love about and am fascinated by in Soul’s Games. I think it is why people are drawn to them.
+
+As I’ve said throughout this article, I don’t think RL1 is impossible either. It just feels that way at first, and when fighting certain bosses. I think it’s the exact right level of difficult that is on the far end of achievable, where you put in enough work, and you probably will win.
+
+Someone might say that a no-hit run would be therefor an even deeper experience. Or a one-handed run. Or some other gimmick that makes the game even less playable, but I think that intrinsically makes it less accessible too. I think an RL1 is an achievable ask for most people. Gred Glintstone states that if you can beat the game, you can beat the game at level one, and I agree.
+
+But to be honest, I’m not trying to suggest this is the only game or situation for this experience. I’m actually hoping to expand the entire concept I’ve talked about throughout this essay into the fact that we can do this anywhere.
+
+We can apply ourselves to fitness in the same way, where we start out with small exercises and over time keep building up what we’re physically capable of doing. If someone keeps this up for a year, what they can do at the end of the year will be inconceivable to their current state.
+
+A person can apply themselves to politics or non-profit work or cause-oriented work like suicide prevention, and if they put in months of effort, they’ll know so much more about the work and how to be effective in it.
+
+There is nothing intrinsically special about a quantum physicist, they just spent more time studying the subject than you have currently. It’s all learnable. You might pick up a basketball today and never make the NBA or WNBA, but if you keep practicing, you can probably get to be the best in your community, and that’s worth something. And you don’t need to be the best to just have fun and get better for its own reward.
+
+I don’t want this whole essay to mean anyone can do anything. That isn’t true. But there is a world of things we can work on, there is a world of challenges we can overcome if we put in the time and effort. If we have faith that we can overcome the struggles set before us, it doesn’t mean we will, but it gives us the mindset to maximize our chances. When we keep looking for victory, no matter how dire or shitty the situation, we might just find it.
+
+I spent the better part of 20 total hours on Promised Consort Radahn. I do suicide prevention work in North Dakota for queer youth. The Radahn fight was a nice, easy, manageable break compared to the work I normally do. I work in impossibilities, complexities, and harm reduction. And Elden Ring gives me an experience I can actually win. Even when it feels impossible. And I take that feeling back to my work.
+
+What talisman am I missing? What should I be focusing on more? Is there a better weapon for this kind of fight? Do I just need more practice? Do I just need more time? It’s all fundamentally the same kind of problem-solving.
+
+And if you can beat Elden Ring at RL1, that’s the start to asking yourself what you really want to do in life. Because, for real, you can do it.
